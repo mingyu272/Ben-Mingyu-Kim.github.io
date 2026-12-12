@@ -64,6 +64,15 @@
     to support sensor-network design. Thank you to my co-authors for their contributions and collaboration. We look
     forward to sharing this work with the sensing, robotics, and control communities! The article is now published
     in Sensors, vol. 26, no. 21, article 6955.
+  image: /images/news/2026-10-sensors-directional-fig4.jpg
+  alt: Four-panel figure showing vessel traffic density near the Savannah Harbor approach, extracted directed vessel
+    segments, the segments mapped into heading and offset coordinates, and the estimated directional trajectory
+    intensity.
+  width: 2000
+  height: 1354
+  caption: Fig. 4 from the paper. Vessel traffic near the Savannah Harbor approach is turned into directed trajectory
+    segments, mapped into heading–offset space, and summarized as a directional trajectory intensity used for sensor
+    placement and orientation.
   links:
   - label: Read the paper →
     url: https://doi.org/10.3390/s26216955
