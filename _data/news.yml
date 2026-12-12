@@ -22,7 +22,7 @@
   - label: Read the preprint (PDF) →
     url: https://arxiv.org/pdf/2611.33737
   - label: 'Related: our Sensors paper on directional sensor placement and orientation →'
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4v3qNoMAAAAJ&sortby=pubdate&citation_for_view=4v3qNoMAAAAJ:Se3iqnhoufwC
+    url: https://doi.org/10.3390/s26216955
 - date: 2026-10
   date_label: October 2026
   id: fuad-cdc-2026-paper-accepted
@@ -66,7 +66,7 @@
     in Sensors, vol. 26, no. 21, article 6955.
   links:
   - label: Read the paper →
-    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4v3qNoMAAAAJ&sortby=pubdate&citation_for_view=4v3qNoMAAAAJ:Se3iqnhoufwC
+    url: https://doi.org/10.3390/s26216955
   - label: 'Venue: Sensors — MDPI →'
     url: https://www.mdpi.com/journal/sensors
 - date: 2026-09
