@@ -74,4 +74,16 @@ groups:
     photo_zoom: 1
 - title: Alumni
   placeholder: Alumni profiles and destinations will be added here.
-  members: []
+  members:
+  - name: Sebastian Oviedo
+    url: https://www.linkedin.com/in/soviedoc/
+    role: Undergraduate Researcher · Alumnus (2025)
+    department: 'Now: Thrust Vector Control Systems Engineer'
+    institution: NASA
+    initials: SO
+    education:
+    - degree: B.S., Electrical and Computer Engineering (Honors)
+      years: '2025'
+      institution: Georgia Southern University, USA
+    research: 'Optimal sensor placement for barrier coverage. Undergraduate Research Award project (2024–2025): Convex
+      Relaxation of the Void-Probability Maximization Problem for Near-Optimal Sensor Placement.'
