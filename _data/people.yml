@@ -72,6 +72,22 @@ groups:
     motto_attribution: Khang Pham | Personal Motto
     photo_position: 50% 10%
     photo_zoom: 1
+  - name: Dale Drummond
+    role: Undergraduate Researcher
+    department: Electrical Engineering
+    institution: Georgia Southern University
+    photo: /images/people/dale-drummond.jpg
+    photo_alt: Dale Drummond
+    initials: DD
+    education:
+    - degree: Bachelor’s in Electrical Engineering
+      status: In progress
+      institution: Georgia Southern University, USA
+    research: Sound field estimation and control, adaptive acoustic channels, machine learning, and signal processing.
+    experience: Outside of school, I work as an electronic instrument technician.
+    fun_fact: My other interests include philosophy, modular synthesizers, and making electronic music.
+    photo_position: 50% 100%
+    photo_zoom: 1
 - title: Alumni
   placeholder: Alumni profiles and destinations will be added here.
   members:
