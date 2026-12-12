@@ -68,6 +68,9 @@ groups:
     research: Digital IC and VLSI design, FPGA/ASIC architectures, and hardware–software co-design for autonomous
       robotics.
     fun_fact: I enjoy drawing when engineering is overwhelming.
+    honors:
+    - '2026–2027 AEP CEC Undergraduate Student Research Award ($1,750) for “Adaptive Information-Sufficient Distributed
+      Decision Making for Scalable Multi-Robot Systems under Nonstationary Stochastic Uncertainty”'
     motto: My ambitions may be bigger than my abilities today, but that's exactly why I keep learning.
     motto_attribution: Khang Pham | Personal Motto
     photo_position: 50% 10%
@@ -84,6 +87,9 @@ groups:
       status: In progress
       institution: Georgia Southern University, USA
     research: Sound field estimation and control, adaptive acoustic channels, machine learning, and signal processing.
+    honors:
+    - '2026–2027 AEP CEC Undergraduate Student Research Award ($1,750) for “Adaptive Acoustic Enclosure Control for
+      Environment-Aware Loudspeaker Response Shaping”'
     experience: Outside of school, I work as an electronic instrument technician.
     fun_fact: My other interests include philosophy, modular synthesizers, and making electronic music.
     photo_position: 50% 100%
