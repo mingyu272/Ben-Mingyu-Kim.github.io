@@ -6,8 +6,18 @@
   title: Paper accepted to IEEE Control Systems Letters
   summary: We’re excited to share that our paper, “Shared-Harmonic Characterization and Robust Orientation-Selection
     Certification for Directional Sensing Under Anisotropic Target Motion,” by Mingyu Kim, Daniel J. Stilwell,
-    and Jorge Jimenez, has been accepted for publication in the IEEE Control Systems Letters (L-CSS)! Thank you
-    to my co-authors for their contributions and collaboration.
+    and Jorge Jimenez, has been accepted for publication in the IEEE Control Systems Letters (L-CSS)! Once a directional
+    sensor is placed, this work shows when its orientation actually matters for detection, and when an orientation
+    chosen from historical target trajectories can still be trusted as future traffic changes. We validate the
+    approach with 2025 AIS ship-traffic data near Terrebonne Bay, Louisiana. Thank you to my co-authors for their
+    contributions and collaboration.
+  image: /images/news/2026-12-lcss-shared-harmonic-fig1.jpg
+  alt: Heat map of historical vessel-trajectory density near Terrebonne Bay, Louisiana, with a grid of candidate
+    sensor locations and two highlighted locations, A and B.
+  width: 1376
+  height: 1032
+  caption: Fig. 1 from the paper. Historical ship-trajectory density from AIS data near Terrebonne Bay, Louisiana,
+    with candidate sensor locations and matched locations A and B.
   links:
   - label: Read the preprint (PDF) →
     url: https://arxiv.org/pdf/2611.33737
