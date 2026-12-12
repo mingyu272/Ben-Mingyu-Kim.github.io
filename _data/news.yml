@@ -21,6 +21,8 @@
   links:
   - label: Read the preprint (PDF) →
     url: https://arxiv.org/pdf/2611.33737
+  - label: 'Related: our Sensors paper on directional sensor placement and orientation →'
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4v3qNoMAAAAJ&sortby=pubdate&citation_for_view=4v3qNoMAAAAJ:Se3iqnhoufwC
 - date: 2026-10
   date_label: October 2026
   id: fuad-cdc-2026-paper-accepted
@@ -60,9 +62,11 @@
     (MDPI)! This work develops a scalable framework for jointly positioning and orienting directional sensors to
     detect targets moving along uncertain trajectories. It combines stochastic modeling with efficient optimization
     to support sensor-network design. Thank you to my co-authors for their contributions and collaboration. We look
-    forward to sharing this work with the sensing, robotics, and control communities! The article is forthcoming
-    and is not yet available online. We’ll add the publication link once it is released.
+    forward to sharing this work with the sensing, robotics, and control communities! The article is now published
+    in Sensors, vol. 26, no. 21, article 6955.
   links:
+  - label: Read the paper →
+    url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4v3qNoMAAAAJ&sortby=pubdate&citation_for_view=4v3qNoMAAAAJ:Se3iqnhoufwC
   - label: 'Venue: Sensors — MDPI →'
     url: https://www.mdpi.com/journal/sensors
 - date: 2026-09
