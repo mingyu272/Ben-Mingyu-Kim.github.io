@@ -10,28 +10,6 @@ groups:
 - title: Graduate Researchers
   placeholder: Graduate researcher profiles will be added here.
   members:
-  - name: Sotheara Oum
-    role: Ph.D. Student
-    department: Electrical and Computer Engineering
-    institution: Georgia Southern University
-    photo: /images/people/sotheara-oum.jpg
-    photo_alt: Sotheara Oum
-    initials: SO
-    education:
-    - degree: Ph.D. in Electrical and Computer Engineering
-      years: 2026–present
-      institution: Georgia Southern University, USA
-    - degree: M.Eng. in Mechatronics, Information and Communication Engineering
-      years: '2022'
-      institution: Institute of Technology of Cambodia, Cambodia
-    - degree: B.Eng. in Industrial and Mechanical Engineering
-      years: '2021'
-      institution: Institute of Technology of Cambodia, Cambodia
-    research: Robotic control and simulation; perception and manipulation; motion planning and optimization; learning-based
-      robotics.
-    fun_fact: I enjoy exploring different cuisines, but garlic is where I draw the line.
-    photo_position: 88% 50%
-    photo_zoom: 2.5
   - name: Adom Akosua Addae Attah
     role: Master’s Student
     department: Electrical and Computer Engineering
