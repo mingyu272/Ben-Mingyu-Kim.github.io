@@ -1,5 +1,16 @@
 # Dates use known month/year precision; same-month entries have no asserted acceptance-day chronology.
 # New announcements within a month are placed after earlier ones for reverse display order.
+- date: 2026-12
+  date_label: December 2026
+  id: lcss-shared-harmonic-paper-accepted
+  title: Paper accepted to IEEE Control Systems Letters
+  summary: We’re excited to share that our paper, “Shared-Harmonic Characterization and Robust Orientation-Selection
+    Certification for Directional Sensing Under Anisotropic Target Motion,” by Mingyu Kim, Daniel J. Stilwell,
+    and Jorge Jimenez, has been accepted for publication in the IEEE Control Systems Letters (L-CSS)! Thank you
+    to my co-authors for their contributions and collaboration.
+  links:
+  - label: Read the preprint (PDF) →
+    url: https://arxiv.org/pdf/2611.33737
 - date: 2026-10
   date_label: October 2026
   id: fuad-cdc-2026-paper-accepted
