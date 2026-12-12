@@ -80,7 +80,11 @@ groups:
     role: Undergraduate Researcher · Alumnus (2025)
     department: 'Now: Thrust Vector Control Systems Engineer'
     institution: NASA
+    photo: /images/people/sebastian-oviedo.jpg
+    photo_alt: Sebastian Oviedo
     initials: SO
+    photo_position: 50% 50%
+    photo_zoom: 1.35
     education:
     - degree: B.S., Electrical and Computer Engineering (Honors)
       years: '2025'
