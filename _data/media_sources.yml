@@ -57,3 +57,11 @@
   origin_archive: lunch photo.zip
   published_image: /images/gallery/olive-garden-welcome-lunch.jpg
   date_from_filename: null
+- original_filename: IMG_5863.jpeg
+  published_image: /images/news/2026-12-cdc-2026-presentation.jpg
+  date_from_filename: null
+  date_context: Supplied as a CDC 2026 (Honolulu, December 2026) presentation photo; no capture date in metadata.
+- original_filename: IMG_5786.jpeg
+  published_image: /images/news/2026-12-cdc-2026-honolulu.jpg
+  date_from_filename: null
+  date_context: Supplied as a CDC 2026 (Honolulu, December 2026) attendance photo; no capture date in metadata.

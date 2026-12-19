@@ -200,3 +200,9 @@ body.armor-legacy { padding-top:0; }
 .armor-news-award .armor-award-classification { font-size:12px; margin-bottom:16px; }
 
 .armor-gallery-date { display:block; margin-bottom:14px; }
+
+/* Two event photos shown together, side by side, without cropping. */
+.armor-news-photo-pair { display:grid; grid-template-columns:4fr 3fr; gap:12px; align-items:start; margin-bottom:22px; }
+.armor-news-photo-pair figure { margin:0; }
+.armor-news-card .armor-news-photo-pair img { width:100%; height:auto; max-height:none; object-fit:contain; }
+.armor-news-section .armor-news-card .armor-news-photo-pair img { max-height:260px; width:auto; max-width:100%; }

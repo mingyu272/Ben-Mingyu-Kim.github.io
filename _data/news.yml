@@ -23,6 +23,32 @@
     url: https://arxiv.org/pdf/2611.33737
   - label: 'Related: our Sensors paper on directional sensor placement and orientation →'
     url: https://doi.org/10.3390/s26216955
+- date: 2026-12
+  date_label: December 2026
+  id: cdc-2026-presentation
+  title: Presenting our work at CDC 2026 in Honolulu
+  summary: Mingyu (Ben) Kim attended the 2026 IEEE Conference on Decision and Control (CDC) in Honolulu, Hawaii, and
+    presented our lab’s paper, “Gamma-Laplace Surrogate for Variance Aware Sensor Placement for Detecting Poisson
+    Distributed Targets,” led by Md Muhtasim Fuad. The talk showed how a better approximation of detection
+    performance improves the ranking of candidate sensor locations during greedy placement.
+  images:
+  - image: /images/news/2026-12-cdc-2026-presentation.jpg
+    alt: Mingyu (Ben) Kim presenting at a lectern beside a projected slide titled Better approximation improves
+      candidate ranking.
+    width: 1600
+    height: 1200
+    caption: Presenting at CDC 2026
+  - image: /images/news/2026-12-cdc-2026-honolulu.jpg
+    alt: Mingyu (Ben) Kim standing beside the CDC 2026 Honolulu, Hawaii sponsor banner in front of a decorated
+      holiday tree.
+    width: 1200
+    height: 1600
+    caption: CDC 2026 · Honolulu, Hawaii
+  links:
+  - label: Read the paper (PDF) →
+    url: https://arxiv.org/pdf/2610.06265
+  - label: CDC 2026 →
+    url: https://cdc2026.ieeecss.org/
 - date: 2026-10
   date_label: October 2026
   id: fuad-cdc-2026-paper-accepted
